@@ -1,0 +1,1 @@
+zig build-exe main.zig -target avr-freestanding-none -mcpu atmega2560 -O ReleaseSmall -fno-compiler-rt -T linker.ld -femit-bin=firmware.elf
